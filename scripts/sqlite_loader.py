@@ -1,3 +1,12 @@
+"""
+Bluestock Mutual Fund Capstone
+
+Author: Sagar
+
+Description:
+This script is part of the ETL pipeline.
+"""
+
 import pandas as pd
 from sqlalchemy import create_engine
 from pathlib import Path

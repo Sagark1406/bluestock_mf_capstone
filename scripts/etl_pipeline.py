@@ -1,3 +1,12 @@
+"""
+Bluestock Mutual Fund Capstone
+
+Author: Sagar
+
+Description:
+This script is part of the ETL pipeline.
+"""
+
 from pathlib import Path
 import pandas as pd
 
